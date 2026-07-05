@@ -1,0 +1,13 @@
+# Backups and logs
+*.log
+*.sql
+*.sql.gz
+backups/
+*.bak_*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
